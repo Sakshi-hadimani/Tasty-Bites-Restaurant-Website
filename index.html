@@ -1,0 +1,336 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Tasty Bites | Italian Restaurant</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- CSS File Link -->
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+
+  <body>
+    <!-- HEADER -->
+    <header class="header">
+      <div class="container navbar">
+        <a href="index.html" class="logo">
+          <img src="images/logo.png" alt="Tasty Bites Logo" />
+        </a>
+
+        <button
+          class="menu-toggle"
+          id="menuToggle"
+          aria-label="Toggle navigation"
+          aria-expanded="false"
+        >
+          ☰
+        </button>
+
+        <nav class="nav-links" id="navLinks">
+          <a href="index.html" class="active">Home</a>
+          <a href="about.html">About</a>
+          <a href="menu.html">Menu</a>
+          <a href="gallery.html">Gallery</a>
+          <a href="contact.html">Contact</a>
+          <a href="menu.html" class="nav-button">Explore Menu</a>
+        </nav>
+      </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="hero">
+      <div class="hero-overlay"></div>
+
+      <div class="container hero-content">
+        <span class="hero-tag"> WELCOME TO TASTY BITES </span>
+
+        <h1>
+          Delicious Food,<br />
+          <span>Wonderful Moments.</span>
+        </h1>
+
+        <p>
+          Experience the authentic taste of Italian cuisine. Fresh ingredients,
+          delicious recipes and unforgettable flavours.
+        </p>
+
+        <div class="hero-buttons">
+          <a href="menu.html" class="btn btn-primary"> Explore Our Menu </a>
+
+          <a href="about.html" class="btn btn-outline"> Discover More </a>
+        </div>
+      </div>
+
+      <div class="hero-bottom">
+        <span>FRESH INGREDIENTS</span>
+        <span>AUTHENTIC FLAVOURS</span>
+        <span>MADE WITH LOVE</span>
+      </div>
+    </section>
+
+    <!-- INTRODUCTION SECTION -->
+    <section class="intro section-padding">
+      <div class="container intro-content">
+        <div class="intro-image">
+          <img
+            src="images/restaurant.jpg"
+            alt="Beautiful restaurant interior"
+          />
+          <div class="image-label">
+            <strong>Fresh & Delicious</strong>
+            <span>Made with love</span>
+          </div>
+        </div>
+
+        <div class="intro-text">
+          <span class="section-tag">OUR STORY</span>
+
+          <h2>
+            Good Food Brings
+            <span>People Together</span>
+          </h2>
+
+          <p>
+            Welcome to Tasty Bites, where every meal is prepared with passion
+            and care. We believe that great food creates beautiful memories.
+          </p>
+
+          <p>
+            From delicious pizzas to creamy pasta and delightful desserts, we
+            bring you a wonderful dining experience with every bite.
+          </p>
+
+          <a href="about.html" class="text-link"> Read Our Story → </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- POPULAR DISHES -->
+    <section class="popular section-padding">
+      <div class="container">
+        <div class="section-heading">
+          <span class="section-tag">OUR SPECIALITIES</span>
+
+          <h2>Popular <span>Dishes</span></h2>
+
+          <p>
+            Discover some of our most loved dishes, prepared specially for you.
+          </p>
+        </div>
+
+        <div class="food-grid">
+          <!-- FOOD 1 -->
+          <div class="food-card">
+            <div class="food-image">
+              <img src="images/pizza.jpg" alt="Delicious Margherita Pizza" />
+            </div>
+
+            <div class="food-details">
+              <span class="food-category">PIZZA</span>
+
+              <h3>Margherita Pizza</h3>
+
+              <p>Fresh tomatoes, mozzarella cheese and aromatic basil.</p>
+
+              <div class="food-bottom">
+                <span class="price">₹249</span>
+
+                <button class="order-btn" data-item="Margherita Pizza">
+                  Order Now +
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- FOOD 2 -->
+          <div class="food-card">
+            <div class="food-image">
+              <img src="images/red sauce pasta.jpg" alt="Red Sauce Pasta" />
+            </div>
+
+            <div class="food-details">
+              <span class="food-category">PASTA</span>
+
+              <h3>Red Sauce Pasta</h3>
+
+              <p>Creamy red sauce pasta with herbs and parmesan cheese.</p>
+
+              <div class="food-bottom">
+                <span class="price">₹199</span>
+
+                <button class="order-btn" data-item="Alfredo Pasta">
+                  Order Now +
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- FOOD 3 -->
+          <div class="food-card">
+            <div class="food-image">
+              <img src="images/bruschetta.jpg" alt="Fresh Italian Bruschetta" />
+            </div>
+
+            <div class="food-details">
+              <span class="food-category">STARTER</span>
+
+              <h3>Italian Bruschetta</h3>
+
+              <p>
+                Crispy bread topped with fresh tomatoes, basil and olive oil.
+              </p>
+
+              <div class="food-bottom">
+                <span class="price">₹149</span>
+
+                <button class="order-btn" data-item="Italian Bruschetta">
+                  Order Now +
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- FOOD 4 -->
+          <div class="food-card">
+            <div class="food-image">
+              <img
+                src="images/Tiramisu Dessert.jpg"
+                alt="Italian Tiramisu Dessert"
+              />
+            </div>
+
+            <div class="food-details">
+              <span class="food-category">DESSERT</span>
+
+              <h3>Classic Tiramisu</h3>
+
+              <p>A delightful Italian dessert with creamy layers and cocoa.</p>
+
+              <div class="food-bottom">
+                <span class="price">₹179</span>
+
+                <button class="order-btn" data-item="Classic Tiramisu">
+                  Order Now +
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="center-button">
+          <a href="menu.html" class="btn btn-primary"> View Full Menu → </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- SPECIAL OFFER -->
+    <section class="offer-section">
+      <div class="container offer-content">
+        <div>
+          <span class="offer-tag">SPECIAL OFFER</span>
+
+          <h2>
+            Good Food Deserves
+            <span>Great Deals!</span>
+          </h2>
+
+          <p>
+            Enjoy a special 15% discount on your first visit. Come and make your
+            moments delicious!
+          </p>
+
+          <a href="menu.html" class="btn btn-light"> Explore Our Menu → </a>
+        </div>
+
+        <div class="discount">
+          <strong>15%</strong>
+          <span>OFF</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- WHY CHOOSE US -->
+    <section class="why-us section-padding">
+      <div class="container">
+        <div class="section-heading">
+          <span class="section-tag">WHY CHOOSE US</span>
+          <h2>Made With <span>Love</span></h2>
+        </div>
+
+        <div class="features-grid">
+          <div class="feature">
+            <div class="feature-icon">🥗</div>
+            <h3>Fresh Ingredients</h3>
+            <p>We use fresh ingredients for delicious meals.</p>
+          </div>
+
+          <div class="feature">
+            <div class="feature-icon">👨‍🍳</div>
+            <h3>Expert Chefs</h3>
+            <p>Every dish is prepared with passion and care.</p>
+          </div>
+
+          <div class="feature">
+            <div class="feature-icon">❤️</div>
+            <h3>Made With Love</h3>
+            <p>We serve every meal with warmth and happiness.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <div class="container footer-grid">
+        <div class="footer-about">
+          <h2>Tasty <span>Bites</span></h2>
+
+          <p>
+            Good Food, Good Mood. Serving delicious food and wonderful memories.
+          </p>
+        </div>
+
+        <div>
+          <h3>Quick Links</h3>
+          <a href="index.html">Home</a>
+          <a href="about.html">About Us</a>
+          <a href="menu.html">Our Menu</a>
+          <a href="gallery.html">Gallery</a>
+          <a href="contact.html">Contact</a>
+        </div>
+
+        <div>
+          <h3>Contact Information</h3>
+          <p>📍 Pune, Maharashtra, India</p>
+          <p>📞 +91 98765 43210</p>
+          <p>✉️ hello@tastybites.com</p>
+        </div>
+
+        <div>
+          <h3>Opening Hours</h3>
+          <p>Monday – Friday</p>
+          <p>10:00 AM – 10:00 PM</p>
+          <p>Saturday – Sunday</p>
+          <p>11:00 AM – 11:00 PM</p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2026 Tasty Bites. All Rights Reserved.</p>
+        <p>Made with ❤️ for food lovers.</p>
+      </div>
+    </footer>
+
+    <!-- JAVASCRIPT File Link-->
+    <script src="js/script.js"></script>
+  </body>
+</html>
